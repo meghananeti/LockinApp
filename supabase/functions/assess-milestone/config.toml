@@ -1,0 +1,2 @@
+[functions.assess-milestone]
+verify_jwt = false

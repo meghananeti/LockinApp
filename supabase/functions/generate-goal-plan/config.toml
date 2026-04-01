@@ -1,0 +1,2 @@
+[functions.generate-goal-plan]
+verify_jwt = false

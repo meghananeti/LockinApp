@@ -1,0 +1,2 @@
+[functions.generate-schedule]
+verify_jwt = false
